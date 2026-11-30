@@ -1,19 +1,89 @@
 {
  "_meta": {
-  "maj": "2026-11-23T18:15:42Z",
+  "maj": "2026-11-30T19:19:26Z",
   "jours": 30,
   "sources": {
    "presse": {
     "GreenUnivers": "ok (10 entrées lues)",
-    "Actu-Environnement": "ok (12 entrées lues)",
+    "Actu-Environnement": "ok (8 entrées lues)",
     "Les-EnR.eu": "ok (10 entrées lues)",
     "Révolution Énergétique": "ok (50 entrées lues)"
    },
-   "recrutent": "ok (68 entreprises)"
+   "recrutent": "ok (70 entreprises)"
   },
   "note": "Signaux faibles : presse énergie/industrie filtrée, entreprises qui recrutent (La Bonne Boîte), salons à venir. coords = coordonnées publiées par SIREN pour enrichir les fiches prospects."
  },
  "presse": [
+  {
+   "titre": "L’autoconsommation collective prospère malgré les incertitudes fiscales",
+   "source": "GreenUnivers",
+   "date": "2026-11-30",
+   "url": "https://www.greenunivers.com/2026/11/lautoconsommation-collective-prospere-malgre-les-incertitudes-fiscales-440168/",
+   "mots": [
+    "autoconsommation"
+   ],
+   "extrait": "Le Sénat a adopté vendredi dernier la suppression de l’exonération d’accise sur l’électricité pour les opérations d’autoconsommation collective (ACC) dans le cadre de l’examen du budget. La mesure fait l’objet d’une âpre bataille entre les développeurs et les pouvoirs publics. En mars, le Conseil d’"
+  },
+  {
+   "titre": "Décarbonation automobile : et si vos solutions faisaient la différence à EQUIP AUTO Paris 2027 ?",
+   "source": "Actu-Environnement",
+   "date": "2026-11-30",
+   "url": "https://www.actu-environnement.com/ae/pdt/equip-auto-paris-2027-decarbonation-automobile-villages-energie-flottes-economie-circulaire-1514.php4#xtor=RSS-6",
+   "mots": [
+    "décarbonation"
+   ],
+   "extrait": ""
+  },
+  {
+   "titre": "Autoconsommation, stockage, optimisation : Trace Software complète son écosystème",
+   "source": "Actu-Environnement",
+   "date": "2026-11-30",
+   "url": "https://www.actu-environnement.com/ae/pdt/trace-software-autoconsommation-stockage-photovoltaique-logiciels-elec-calc-archelios-pro-1505.php4#xtor=RSS-6",
+   "mots": [
+    "autoconsommation"
+   ],
+   "extrait": "elec calc et archelios PRO, deux logiciels phares de Trace Software, n’en finissent pas d’évoluer. À EnerGaïa, l’éditeur normand présentera les dernières fonctionnalités. Objectif : la performance énergétique et économique dans un même environnement."
+  },
+  {
+   "titre": "La Corse va-t-elle devenir autonome en énergie grâce à l’hydrogène vert ?",
+   "source": "Révolution Énergétique",
+   "date": "2026-11-30",
+   "url": "https://www.revolution-energetique.com/actus/la-corse-va-t-elle-devenir-autonome-en-energie-grace-a-lhydrogene-vert/",
+   "mots": [
+    "décarboner"
+   ],
+   "extrait": "Peu ou pas connectés au réseau continental, les territoires insulaires peinent souvent à décarboner leur production d’électricité. En Corse, la clé de ce défi pourrait […] L’article La Corse va-t-elle devenir autonome en énergie grâce à l’hydrogène vert ? est apparu en premier sur Révolution Énergét"
+  },
+  {
+   "titre": "Bay Wa r.e. prépare sa première centrale solaire flottante en France",
+   "source": "GreenUnivers",
+   "date": "2026-11-27",
+   "url": "https://www.greenunivers.com/2026/11/bay-wa-r-e-prepare-sa-premiere-centrale-solaire-flottante-en-france-440015/",
+   "mots": [
+    "solaire"
+   ],
+   "extrait": "Difficultés financières de la maison-mère allemande et en France, réduction d’effectifs, des coûts, réorganisation… Ces vicissitudes n’ont pas empêché Bay Wa r.e. d’être présent cette semaine et comme chaque année au Salon des maires, avec un stand et une équipe. La filiale française a une expérienc"
+  },
+  {
+   "titre": "Le monde ne se décarbone pas assez vite selon le dernier rapport de l’Agence internationale de l’énergie",
+   "source": "Révolution Énergétique",
+   "date": "2026-11-27",
+   "url": "https://www.revolution-energetique.com/actus/le-monde-ne-se-decarbone-pas-assez-vite-selon-le-dernier-rapport-de-lagence-internationale-de-lenergie/",
+   "mots": [
+    "décarbonation"
+   ],
+   "extrait": "L’évolution de la décarbonation du mix électrique fait régulièrement la une de l’actualité mondiale avec un déploiement toujours plus impressionnant d’énergies renouvelables, en particulier en […] L’article Le monde ne se décarbone pas assez vite selon le dernier rapport de l’Agence internationale d"
+  },
+  {
+   "titre": "Black Friday : la batterie solaire Anker Solarbank 2 Plus chute à 579 € sur Amazon",
+   "source": "Révolution Énergétique",
+   "date": "2026-11-25",
+   "url": "https://www.revolution-energetique.com/actus/anker-solarbank-2-plus-promo-black-friday/",
+   "mots": [
+    "solaire"
+   ],
+   "extrait": "Le Black Friday fait tomber la Solarbank 2 E1600 Plus d’Anker à 579 € sur Amazon. Cette batterie de 1,6 kWh embarque son propre micro-onduleur. […] L’article Black Friday : la batterie solaire Anker Solarbank 2 Plus chute à 579 € sur Amazon est apparu en premier sur Révolution Énergétique ."
+  },
   {
    "titre": "Heures creuses : il y en aura moins la nuit pour 10 millions d’abonnés à l’électricité",
    "source": "Révolution Énergétique",
@@ -126,108 +196,18 @@
     "enedis"
    ],
    "extrait": "La part des conducteurs de voitures électriques qui programment leur recharge à domicile ne décolle pas, selon une enquête d’Enedis. Un curieux comportement, alors que […] L’article Voiture électrique : pourquoi deux conducteurs sur trois ne programment toujours pas leur recharge est apparu en premi"
-  },
-  {
-   "titre": "Cette entreprise veut décarboner la chaleur industrielle grâce au solaire",
-   "source": "Révolution Énergétique",
-   "date": "2026-10-29",
-   "url": "https://www.revolution-energetique.com/actus/cette-entreprise-veut-decarboner-la-chaleur-industrielle-grace-au-solaire/",
-   "mots": [
-    "solaire",
-    "décarbonation",
-    "décarboner"
-   ],
-   "extrait": "La chaleur industrielle est l’un des gros enjeux de la décarbonation. Des solutions existent, mais ont toutes leur lot d’inconvénients : coûts élevés, difficulté de […] L’article Cette entreprise veut décarboner la chaleur industrielle grâce au solaire est apparu en premier sur Révolution Énergétiqu"
-  },
-  {
-   "titre": "Fenêtres, combles, VMC : ce que le nouveau régime MaPrimeRénov’ change depuis septembre 2026",
-   "source": "Révolution Énergétique",
-   "date": "2026-10-27",
-   "url": "https://www.revolution-energetique.com/actus/fenetres-combles-vmc-ce-que-le-nouveau-regime-maprimerenov-change-depuis-septembre-2026/",
-   "mots": [
-    "prime"
-   ],
-   "extrait": "Depuis le 1er septembre 2026, plusieurs travaux courants comme l’isolation des combles ou le remplacement des fenêtres ne sont plus finançables en geste isolé. Ce […] L’article Fenêtres, combles, VMC : ce que le nouveau régime MaPrimeRénov’ change depuis septembre 2026 est apparu en premier sur Révo"
-  },
-  {
-   "titre": "Cette entreprise va toucher 180 000 € par an grâce à sa toiture solaire",
-   "source": "Révolution Énergétique",
-   "date": "2026-10-25",
-   "url": "https://www.revolution-energetique.com/actus/cette-entreprise-va-toucher-180-000-e-par-an-grace-a-sa-toiture-solaire/",
-   "mots": [
-    "solaire"
-   ],
-   "extrait": "En emménageant dans de nouveaux locaux plus grands, la coopérative lyonnaise Articop a fait d’une pierre deux coups. Outre le fait de disposer d’une plus […] L’article Cette entreprise va toucher 180 000 € par an grâce à sa toiture solaire est apparu en premier sur Révolution Énergétique ."
-  },
-  {
-   "titre": "Cette petite île grecque est désormais autonome grâce aux énergies renouvelables et aux batteries",
-   "source": "Révolution Énergétique",
-   "date": "2026-10-24",
-   "url": "https://www.revolution-energetique.com/actus/cette-petite-ile-grecque-est-desormais-autonome-grace-aux-energies-renouvelables-et-aux-batteries/",
-   "mots": [
-    "décarbonation"
-   ],
-   "extrait": "La décarbonation des territoires insulaires est un défi difficile à surmonter. Mais la Grèce vient de franchir une étape importante en rendant autonome la petite […] L’article Cette petite île grecque est désormais autonome grâce aux énergies renouvelables et aux batteries est apparu en premier sur "
   }
  ],
  "recrutent": [
   {
-   "siren": "908421779",
-   "siret": "90842177900020",
-   "nom": "AESC FRANCE S.A.S. (ENVISION AESC)",
-   "adresse": "59552 Lambres-lez-Douai",
+   "siren": "420559056",
+   "siret": "42055905600031",
+   "nom": "TOYOTA MOTOR MANUFACTURING FRANCE",
+   "adresse": "59264 Onnaing",
    "dep": "59",
-   "taille": "10-19",
-   "score": 84,
-   "naf": "Fabrication de piles et d'accumulateurs électriques",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "665580072",
-   "siret": "66558007200197",
-   "nom": "BONDUELLE EUROPE LONG LIFE",
-   "adresse": "80200 Estrées-Mons",
-   "dep": "80",
-   "taille": "",
-   "score": 84,
-   "naf": "Autre transformation et conservation de légumes",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "948863501",
-   "siret": "94886350100029",
-   "nom": "GIGA VERKOR IMMO",
-   "adresse": "59630 Bourbourg",
-   "dep": "59",
-   "taille": "",
-   "score": 80,
-   "naf": "Fabrication de piles et d'accumulateurs électriques",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "323859249",
-   "siret": "32385924900035",
-   "nom": "SOCIETE DE DISTRIBUTION NOEUXOISE (CENTRE LECLERC)",
-   "adresse": "62290 Nœux-les-Mines",
-   "dep": "62",
-   "taille": "250-499",
-   "score": 80,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "999473366",
-   "siret": "99947336600014",
-   "nom": "CERNAY DISTRIBUTION (CARREFOUR)",
-   "adresse": "51100 Reims",
-   "dep": "51",
-   "taille": "",
-   "score": 77,
-   "naf": "Hypermarchés",
+   "taille": "2000-4999",
+   "score": 87,
+   "naf": "Construction de véhicules automobiles",
    "tel": "",
    "site": ""
   },
@@ -238,20 +218,164 @@
    "adresse": "62159 Vaulx-Vraucourt",
    "dep": "62",
    "taille": "100-199",
-   "score": 74,
+   "score": 84,
    "naf": "Autre transformation et conservation de légumes",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "410409460",
-   "siret": "41040946000558",
-   "nom": "AUCHAN HYPERMARCHE (AUCHAN)",
-   "adresse": "59115 Leers",
+   "siren": "908421779",
+   "siret": "90842177900020",
+   "nom": "AESC FRANCE S.A.S. (ENVISION AESC)",
+   "adresse": "59552 Lambres-lez-Douai",
+   "dep": "59",
+   "taille": "10-19",
+   "score": 83,
+   "naf": "Fabrication de piles et d'accumulateurs électriques",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "215905993",
+   "siret": "21590599300014",
+   "nom": "COMMUNE DE TOURCOING (MAIRIE)",
+   "adresse": "59200 Tourcoing",
+   "dep": "59",
+   "taille": "1000-1999",
+   "score": 82,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "665580072",
+   "siret": "66558007200197",
+   "nom": "BONDUELLE EUROPE LONG LIFE",
+   "adresse": "80200 Estrées-Mons",
+   "dep": "80",
+   "taille": "",
+   "score": 82,
+   "naf": "Autre transformation et conservation de légumes",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "334440112",
+   "siret": "33444011200012",
+   "nom": "PATISSERIE PASQUIER VRON (PASQUIER)",
+   "adresse": "80120 Vron",
+   "dep": "80",
+   "taille": "250-499",
+   "score": 81,
+   "naf": "Fabrication industrielle de pain et de pâtisserie fraîche",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "794551416",
+   "siret": "79455141600033",
+   "nom": "CALAIS DOCKS",
+   "adresse": "62100 Calais",
+   "dep": "62",
+   "taille": "50-99",
+   "score": 79,
+   "naf": "Manutention portuaire",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "200070993",
+   "siret": "20007099300015",
+   "nom": "CA DE LA BAIE DE SOMME",
+   "adresse": "80100 Abbeville",
+   "dep": "80",
+   "taille": "500-999",
+   "score": 78,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "352711147",
+   "siret": "35271114700020",
+   "nom": "CHAMDIS (CENTRE E LECLERC)",
+   "adresse": "51370 Saint-Brice-Courcelles",
+   "dep": "51",
+   "taille": "500-999",
+   "score": 76,
+   "naf": "Hypermarchés",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "323859249",
+   "siret": "32385924900035",
+   "nom": "SOCIETE DE DISTRIBUTION NOEUXOISE (CENTRE LECLERC)",
+   "adresse": "62290 Nœux-les-Mines",
+   "dep": "62",
+   "taille": "250-499",
+   "score": 74,
+   "naf": "Hypermarchés",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "255901506",
+   "siret": "25590150600048",
+   "nom": "SI DES DUNES DE FLANDRE",
+   "adresse": "59123 Zuydcoote",
+   "dep": "59",
+   "taille": "50-99",
+   "score": 72,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "216201087",
+   "siret": "21620108700014",
+   "nom": "COMMUNE DE BERCK (MAIRIE)",
+   "adresse": "62600 Berck",
+   "dep": "62",
+   "taille": "250-499",
+   "score": 72,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "215403957",
+   "siret": "21540395700016",
+   "nom": "COMMUNE DE NANCY (MAIRIE)",
+   "adresse": "54000 Nancy",
+   "dep": "54",
+   "taille": "1000-1999",
+   "score": 71,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "215906462",
+   "siret": "21590646200019",
+   "nom": "COMMUNE DE WASQUEHAL (MAIRIE)",
+   "adresse": "59290 Wasquehal",
+   "dep": "59",
+   "taille": "250-499",
+   "score": 69,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "434040119",
+   "siret": "43404011900068",
+   "nom": "PROCHEQUE NORD",
+   "adresse": "59650 Villeneuve-d'Ascq",
    "dep": "59",
    "taille": "500-999",
-   "score": 72,
-   "naf": "Hypermarchés",
+   "score": 69,
+   "naf": "Traitement de données, hébergement et activités connexes",
    "tel": "",
    "site": ""
   },
@@ -262,31 +386,67 @@
    "adresse": "54500 Vandœuvre-lès-Nancy",
    "dep": "54",
    "taille": "1000-1999",
-   "score": 70,
+   "score": 68,
    "naf": "Recherche-développement en autres sciences physiques et naturelles",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "530675222",
-   "siret": "53067522200224",
-   "nom": "LOGISTIQUE FRANCE SAS",
-   "adresse": "62141 Évin-Malmaison",
-   "dep": "62",
-   "taille": "",
-   "score": 70,
-   "naf": "Entreposage et stockage non frigorifique",
+   "siren": "384560942",
+   "siret": "38456094200045",
+   "nom": "LEROY MERLIN FRANCE",
+   "adresse": "59260 Lezennes",
+   "dep": "59",
+   "taille": "1000-1999",
+   "score": 68,
+   "naf": "Commerce de détail de quincaillerie, peintures et verres en grandes surfaces (400 m2et plus)",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "410409460",
-   "siret": "41040946000111",
-   "nom": "AUCHAN HYPERMARCHE (AUCHAN)",
-   "adresse": "59223 Roncq",
+   "siren": "403872757",
+   "siret": "40387275700048",
+   "nom": "SARL VERONE PRODUCTIONS",
+   "adresse": "59000 Lille",
    "dep": "59",
-   "taille": "500-999",
-   "score": 69,
+   "taille": "50-99",
+   "score": 68,
+   "naf": "Activités de soutien au spectacle vivant",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "327034955",
+   "siret": "32703495500051",
+   "nom": "CL NORD",
+   "adresse": "62128 Wancourt",
+   "dep": "62",
+   "taille": "250-499",
+   "score": 66,
+   "naf": "Transports routiers de fret interurbains",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "200041960",
+   "siret": "20004196000135",
+   "nom": "CC PEVELE-CAREMBAULT",
+   "adresse": "59710 Pont-à-Marcq",
+   "dep": "59",
+   "taille": "200-249",
+   "score": 65,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "490570330",
+   "siret": "49057033000020",
+   "nom": "FROUDIS (CENTRE DISTRIBUTEUR E. LECLERC)",
+   "adresse": "54390 Frouard",
+   "dep": "54",
+   "taille": "250-499",
+   "score": 64,
    "naf": "Hypermarchés",
    "tel": "",
    "site": ""
@@ -298,7 +458,103 @@
    "adresse": "54710 Fléville-devant-Nancy",
    "dep": "54",
    "taille": "50-99",
-   "score": 66,
+   "score": 63,
+   "naf": "Transports routiers de fret de proximité",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "200034718",
+   "siret": "20003471800011",
+   "nom": "CC DE VITRY, CHAMPAGNE ET DER",
+   "adresse": "51300 Vitry-le-François",
+   "dep": "51",
+   "taille": "250-499",
+   "score": 60,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "218000016",
+   "siret": "21800001600012",
+   "nom": "COMMUNE D'ABBEVILLE (MAIRIE)",
+   "adresse": "80100 Abbeville",
+   "dep": "80",
+   "taille": "250-499",
+   "score": 60,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "665580072",
+   "siret": "66558007200288",
+   "nom": "BONDUELLE EUROPE LONG LIFE (BELL)",
+   "adresse": "80200 Estrées-Mons",
+   "dep": "80",
+   "taille": "500-999",
+   "score": 59,
+   "naf": "Autre transformation et conservation de légumes",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "215405788",
+   "siret": "21540578800013",
+   "nom": "COMMUNE DE VILLERS LES NANCY (MAIRIE)",
+   "adresse": "54600 Villers-lès-Nancy",
+   "dep": "54",
+   "taille": "200-249",
+   "score": 58,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "891448672",
+   "siret": "89144867200024",
+   "nom": "BM TRANSPORT",
+   "adresse": "51100 Reims",
+   "dep": "51",
+   "taille": "",
+   "score": 57,
+   "naf": "Transports routiers de fret interurbains",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "530675222",
+   "siret": "53067522200224",
+   "nom": "LOGISTIQUE FRANCE SAS",
+   "adresse": "62141 Évin-Malmaison",
+   "dep": "62",
+   "taille": "",
+   "score": 57,
+   "naf": "Entreposage et stockage non frigorifique",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "216206433",
+   "siret": "21620643300015",
+   "nom": "COMMUNE D'OUTREAU (MAIRIE)",
+   "adresse": "62230 Outreau",
+   "dep": "62",
+   "taille": "250-499",
+   "score": 57,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "918967209",
+   "siret": "91896720900019",
+   "nom": "CAR AVENUE LOGISTIC",
+   "adresse": "54700 Lesménils",
+   "dep": "54",
+   "taille": "",
+   "score": 56,
    "naf": "Transports routiers de fret de proximité",
    "tel": "",
    "site": ""
@@ -310,80 +566,8 @@
    "adresse": "59800 Lille",
    "dep": "59",
    "taille": "500-999",
-   "score": 66,
+   "score": 56,
    "naf": "Recherche-développement en sciences humaines et sociales",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "200005478",
-   "siret": "20000547800017",
-   "nom": "OPERA NATIONAL DE NANCY-LORRAINE",
-   "adresse": "54000 Nancy",
-   "dep": "54",
-   "taille": "100-199",
-   "score": 65,
-   "naf": "Arts du spectacle vivant",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "215901554",
-   "siret": "21590155400018",
-   "nom": "COMMUNE DE COUDEKERQUE BRANCHE (MAIRIE)",
-   "adresse": "59210 Coudekerque-Branche",
-   "dep": "59",
-   "taille": "250-499",
-   "score": 64,
-   "naf": "Administration publique générale",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "804911592",
-   "siret": "80491159200025",
-   "nom": "ETAPLEDIS (E.LECLERC ETAPLES)",
-   "adresse": "62630 Étaples",
-   "dep": "62",
-   "taille": "100-199",
-   "score": 62,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "665580072",
-   "siret": "66558007200288",
-   "nom": "BONDUELLE EUROPE LONG LIFE (BELL)",
-   "adresse": "80200 Estrées-Mons",
-   "dep": "80",
-   "taille": "500-999",
-   "score": 61,
-   "naf": "Autre transformation et conservation de légumes",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "410206437",
-   "siret": "41020643700023",
-   "nom": "RENAULT ELECTRICITY",
-   "adresse": "59500 Douai",
-   "dep": "59",
-   "taille": "",
-   "score": 59,
-   "naf": "Construction de véhicules automobiles",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "215900119",
-   "siret": "21590011900011",
-   "nom": "COMMUNE D ANNOEULLIN (MAIRIE Annoeullin)",
-   "adresse": "59112 Annœullin",
-   "dep": "59",
-   "taille": "200-249",
-   "score": 58,
-   "naf": "Administration publique générale",
    "tel": "",
    "site": ""
   },
@@ -394,32 +578,56 @@
    "adresse": "02100 Saint-Quentin",
    "dep": "02",
    "taille": "",
-   "score": 57,
+   "score": 55,
    "naf": "Transports routiers de fret interurbains",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "542065479",
-   "siret": "54206547901353",
-   "nom": "STELLANTIS AUTO SAS",
-   "adresse": "59111 Lieu-Saint-Amand",
-   "dep": "59",
-   "taille": "1000-1999",
-   "score": 57,
-   "naf": "Construction de véhicules automobiles",
+   "siren": "200005478",
+   "siret": "20000547800017",
+   "nom": "OPERA NATIONAL DE NANCY-LORRAINE",
+   "adresse": "54000 Nancy",
+   "dep": "54",
+   "taille": "100-199",
+   "score": 55,
+   "naf": "Arts du spectacle vivant",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "391166089",
-   "siret": "39116608900048",
-   "nom": "ASS RECUP'TRI",
-   "adresse": "62160 Aix-Noulette",
+   "siren": "216200659",
+   "siret": "21620065900011",
+   "nom": "COMMUNE D'AVION (MAIRIE)",
+   "adresse": "62210 Avion",
    "dep": "62",
+   "taille": "250-499",
+   "score": 55,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "921375614",
+   "siret": "92137561400028",
+   "nom": "DIANI FRERES",
+   "adresse": "02100 Saint-Quentin",
+   "dep": "02",
    "taille": "",
-   "score": 57,
-   "naf": "Collecte des déchets non dangereux",
+   "score": 54,
+   "naf": "Transports routiers de fret interurbains",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "216207712",
+   "siret": "21620771200011",
+   "nom": "COMMUNE DE SALLAUMINES (MAIRIE)",
+   "adresse": "62430 Sallaumines",
+   "dep": "62",
+   "taille": "250-499",
+   "score": 54,
+   "naf": "Administration publique générale",
    "tel": "",
    "site": ""
   },
@@ -430,152 +638,20 @@
    "adresse": "54800 Conflans-en-Jarnisy",
    "dep": "54",
    "taille": "200-249",
-   "score": 56,
+   "score": 53,
    "naf": "Hypermarchés",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "410409460",
-   "siret": "41040946000921",
-   "nom": "AUCHAN HYPERMARCHE (AUCHAN)",
-   "adresse": "54520 Laxou",
-   "dep": "54",
-   "taille": "250-499",
-   "score": 56,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "519037584",
-   "siret": "51903758413226",
-   "nom": "SNCF VOYAGEURS (TECHNICENTRE)",
-   "adresse": "59260 Lille",
-   "dep": "59",
-   "taille": "",
-   "score": 56,
-   "naf": "Transport ferroviaire interurbain de voyageurs",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "410409460",
-   "siret": "41040946000855",
-   "nom": "AUCHAN HYPERMARCHE (AUCHAN)",
-   "adresse": "80480 Dury",
-   "dep": "80",
-   "taille": "250-499",
-   "score": 54,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "380368316",
-   "siret": "38036831600176",
-   "nom": "MAUFFREY SAS",
-   "adresse": "54200 Toul",
-   "dep": "54",
+   "siren": "216205161",
+   "siret": "21620516100013",
+   "nom": "COMMUNE DE LILLERS (MAIRIE)",
+   "adresse": "62190 Lillers",
+   "dep": "62",
    "taille": "100-199",
    "score": 53,
-   "naf": "Transports routiers de fret interurbains",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "786920306",
-   "siret": "78692030600911",
-   "nom": "CORA",
-   "adresse": "62700 Bruay-la-Buissière",
-   "dep": "62",
-   "taille": "250-499",
-   "score": 49,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "885581033",
-   "siret": "88558103300218",
-   "nom": "REGIONALE LOCATION ET SERVICES TEXTILES (ELIS CALAIS)",
-   "adresse": "62137 Coulogne",
-   "dep": "62",
-   "taille": "100-199",
-   "score": 49,
-   "naf": "Location et location-bail d'autres biens personnels et domestiques",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "532582541",
-   "siret": "53258254100043",
-   "nom": "PERRENOT BEKAERT",
-   "adresse": "62223 Athies",
-   "dep": "62",
-   "taille": "100-199",
-   "score": 48,
-   "naf": "Transports routiers de fret interurbains",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "783279961",
-   "siret": "78327996100024",
-   "nom": "DOMMARTIN DISTRIBUTION (CENTRE DISTRIBUTEUR E. LECLERC)",
-   "adresse": "54200 Dommartin-lès-Toul",
-   "dep": "54",
-   "taille": "100-199",
-   "score": 45,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "892488438",
-   "siret": "89248843800029",
-   "nom": "ID LOGISTICS SELECTIVE 19",
-   "adresse": "80470 Saint-Sauveur",
-   "dep": "80",
-   "taille": "",
-   "score": 44,
-   "naf": "Entreposage et stockage non frigorifique",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "343262622",
-   "siret": "34326262226003",
-   "nom": "LIDL",
-   "adresse": "54840 Gondreville",
-   "dep": "54",
-   "taille": "",
-   "score": 40,
-   "naf": "Entreposage et stockage frigorifique",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "786920306",
-   "siret": "78692030600879",
-   "nom": "CORA",
-   "adresse": "51350 Cormontreuil",
-   "dep": "51",
-   "taille": "250-499",
-   "score": 39,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "338650898",
-   "siret": "33865089800020",
-   "nom": "TRANSPORTS MAUFFREY NORD",
-   "adresse": "62440 Harnes",
-   "dep": "62",
-   "taille": "100-199",
-   "score": 39,
-   "naf": "Transports routiers de fret interurbains",
+   "naf": "Administration publique générale",
    "tel": "",
    "site": ""
   },
@@ -586,20 +662,92 @@
    "adresse": "51100 Reims",
    "dep": "51",
    "taille": "",
-   "score": 38,
+   "score": 52,
    "naf": "Transports routiers de fret de proximité",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "215405473",
-   "siret": "21540547300012",
-   "nom": "COMMUNE DE VANDOEUVRE LES NANCY (MAIRIE)",
-   "adresse": "54500 Vandœuvre-lès-Nancy",
+   "siren": "410409460",
+   "siret": "41040946000921",
+   "nom": "AUCHAN HYPERMARCHE (AUCHAN)",
+   "adresse": "54520 Laxou",
    "dep": "54",
-   "taille": "500-999",
-   "score": 38,
+   "taille": "250-499",
+   "score": 52,
+   "naf": "Hypermarchés",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "482265451",
+   "siret": "48226545100013",
+   "nom": "RIVERY EXPLOITATION",
+   "adresse": "80136 Rivery",
+   "dep": "80",
+   "taille": "100-199",
+   "score": 51,
+   "naf": "Hypermarchés",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "288000029",
+   "siret": "28800002900018",
+   "nom": "CENTRE DEPARTEMENTAL DE GESTION DE LA FO",
+   "adresse": "80000 Amiens",
+   "dep": "80",
+   "taille": "50-99",
+   "score": 50,
    "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "338902505",
+   "siret": "33890250500043",
+   "nom": "LES RECEPTIONS BERTACCHI",
+   "adresse": "51430 Bezannes",
+   "dep": "51",
+   "taille": "50-99",
+   "score": 47,
+   "naf": "Services des traiteurs",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "892488438",
+   "siret": "89248843800029",
+   "nom": "ID LOGISTICS SELECTIVE 19",
+   "adresse": "80470 Saint-Sauveur",
+   "dep": "80",
+   "taille": "",
+   "score": 46,
+   "naf": "Entreposage et stockage non frigorifique",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "410409460",
+   "siret": "41040946000855",
+   "nom": "AUCHAN HYPERMARCHE (AUCHAN)",
+   "adresse": "80480 Dury",
+   "dep": "80",
+   "taille": "250-499",
+   "score": 46,
+   "naf": "Hypermarchés",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "447863036",
+   "siret": "44786303600029",
+   "nom": "DEPORT TRAITEUR PERE ET FILS",
+   "adresse": "51000 Châlons-en-Champagne",
+   "dep": "51",
+   "taille": "10-19",
+   "score": 41,
+   "naf": "Charcuterie",
    "tel": "",
    "site": ""
   },
@@ -610,200 +758,92 @@
    "adresse": "51480 Venteuil",
    "dep": "51",
    "taille": "",
-   "score": 36,
+   "score": 40,
    "naf": "Services des traiteurs",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "953105764",
-   "siret": "95310576400021",
-   "nom": "2C LOG",
-   "adresse": "51520 Saint-Martin-sur-le-Pré",
-   "dep": "51",
-   "taille": "",
-   "score": 35,
-   "naf": "Affrètement et organisation des transports",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "343262622",
-   "siret": "34326262226144",
-   "nom": "LIDL",
-   "adresse": "62120 Saint-Augustin",
-   "dep": "62",
-   "taille": "",
-   "score": 33,
-   "naf": "Entreposage et stockage frigorifique",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "309345643",
-   "siret": "30934564300022",
-   "nom": "ROYE DISTRIBUTION",
-   "adresse": "80700 Roye",
+   "siren": "311550479",
+   "siret": "31155047900019",
+   "nom": "DOMAINE DE LA DUNE FLEURIE",
+   "adresse": "80120 Quend",
    "dep": "80",
+   "taille": "20-49",
+   "score": 37,
+   "naf": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "215402744",
+   "siret": "21540274400019",
+   "nom": "COMMUNE DE JARVILLE LA MALGRANGE (MAIRIE)",
+   "adresse": "54140 Jarville-la-Malgrange",
+   "dep": "54",
+   "taille": "100-199",
+   "score": 36,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "215106022",
+   "siret": "21510602200019",
+   "nom": "COMMUNE DE VITRY LE FRANCOIS (MAIRIE)",
+   "adresse": "51300 Vitry-le-François",
+   "dep": "51",
+   "taille": "100-199",
+   "score": 34,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "301693271",
+   "siret": "30169327100050",
+   "nom": "VILLETTE VIANDES",
+   "adresse": "02400 Chierry",
+   "dep": "02",
+   "taille": "20-49",
+   "score": 33,
+   "naf": "Transformation et conservation de la viande de boucherie",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "215101619",
+   "siret": "21510161900017",
+   "nom": "COMMUNE DE CORMONTREUIL (MAIRIE CORMONTREUIL)",
+   "adresse": "51350 Cormontreuil",
+   "dep": "51",
    "taille": "50-99",
    "score": 32,
-   "naf": "Hypermarchés",
+   "naf": "Administration publique générale",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "451321335",
-   "siret": "45132133500379",
-   "nom": "CARREFOUR HYPERMARCHES",
-   "adresse": "51430 Tinqueux",
+   "siren": "325685139",
+   "siret": "32568513900017",
+   "nom": "AXON CABLE",
+   "adresse": "51210 Montmirail",
    "dep": "51",
-   "taille": "200-249",
+   "taille": "500-999",
    "score": 30,
-   "naf": "Hypermarchés",
+   "naf": "Fabrication de composants électroniques",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "410409460",
-   "siret": "41040946001820",
-   "nom": "AUCHAN HYPERMARCHE (AUCHAN)",
-   "adresse": "54350 Mont-Saint-Martin",
-   "dep": "54",
-   "taille": "250-499",
-   "score": 30,
-   "naf": "Hypermarchés",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "775688732",
-   "siret": "77568873206209",
-   "nom": "APF FRANCE HANDICAP",
-   "adresse": "51100 Reims",
-   "dep": "51",
-   "taille": "100-199",
-   "score": 25,
-   "naf": "Aide par le travail",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "330189028",
-   "siret": "33018902800021",
-   "nom": "NORIAP",
-   "adresse": "80440 Boves",
-   "dep": "80",
-   "taille": "250-499",
-   "score": 24,
-   "naf": "Commerce de gros (commerce interentreprises) de céréales, de tabac non manufacturé, de semences et d'aliments pour le bétail",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "812914794",
-   "siret": "81291479400035",
-   "nom": "GUEUDET PR NORD",
-   "adresse": "80440 Boves",
-   "dep": "80",
-   "taille": "",
-   "score": 24,
-   "naf": "Commerce de détail d'équipements automobiles",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "304927072",
-   "siret": "30492707200047",
-   "nom": "TRANSPORTS CAILLOT",
-   "adresse": "51450 Bétheny",
-   "dep": "51",
-   "taille": "200-249",
-   "score": 23,
-   "naf": "Transports routiers de fret interurbains",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "888525615",
-   "siret": "88852561500033",
-   "nom": "MFP",
-   "adresse": "08400 Vouziers",
+   "siren": "317238061",
+   "siret": "31723806100285",
+   "nom": "BOUCHERS SERVICES",
+   "adresse": "08200 Sedan",
    "dep": "08",
-   "taille": "3-5",
-   "score": 20,
-   "naf": "Travaux de menuiserie bois et PVC",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "537517765",
-   "siret": "53751776500039",
-   "nom": "PERRENOT CHAMPAGNE",
-   "adresse": "51520 Saint-Martin-sur-le-Pré",
-   "dep": "51",
    "taille": "50-99",
-   "score": 20,
-   "naf": "Transports routiers de fret de proximité",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "351745724",
-   "siret": "35174572400325",
-   "nom": "MEUBLES IKEA FRANCE (IKEA)",
-   "adresse": "51370 Thillois",
-   "dep": "51",
-   "taille": "200-249",
    "score": 19,
-   "naf": "Commerce de détail de meubles",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "510087372",
-   "siret": "51008737200023",
-   "nom": "BLONDEL AEROLOGISTIQUE",
-   "adresse": "80300 Méaulte",
-   "dep": "80",
-   "taille": "100-199",
-   "score": 16,
-   "naf": "Entreposage et stockage non frigorifique",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "439955741",
-   "siret": "43995574100046",
-   "nom": "EASY LOGISTIQUE",
-   "adresse": "80830 L'Étoile",
-   "dep": "80",
-   "taille": "",
-   "score": 14,
-   "naf": "Entreposage et stockage non frigorifique",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "482265451",
-   "siret": "48226545100021",
-   "nom": "RIVERY EXPLOITATION (LECLERC)",
-   "adresse": "80440 Boves",
-   "dep": "80",
-   "taille": "10-19",
-   "score": 13,
-   "naf": "Vente à distance sur catalogue général",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "397732132",
-   "siret": "39773213200048",
-   "nom": "ARZEL",
-   "adresse": "02400 Bézu-Saint-Germain",
-   "dep": "02",
-   "taille": "10-19",
-   "score": 11,
-   "naf": "Travaux de menuiserie métallique et serrurerie",
+   "naf": "Transformation et conservation de la viande de boucherie",
    "tel": "",
    "site": ""
   },
@@ -814,20 +854,20 @@
    "adresse": "02260 La Capelle",
    "dep": "02",
    "taille": "",
-   "score": 10,
+   "score": 12,
    "naf": "Analyses, essais et inspections techniques",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "900797861",
-   "siret": "90079786100029",
-   "nom": "MEB MARKET (MARCHE AUX AFFAIRES)",
-   "adresse": "02170 Le Nouvion-en-Thiérache",
+   "siren": "894037209",
+   "siret": "89403720900042",
+   "nom": "FZ TRANS",
+   "adresse": "02300 Chauny",
    "dep": "02",
    "taille": "",
-   "score": 10,
-   "naf": "Commerce de gros (commerce interentreprises) d'autres biens domestiques",
+   "score": 8,
+   "naf": "Transports routiers de fret de proximité",
    "tel": "",
    "site": ""
   },
@@ -838,56 +878,44 @@
    "adresse": "02200 Ploisy",
    "dep": "02",
    "taille": "50-99",
-   "score": 9,
+   "score": 8,
    "naf": "Commerce de gros (commerce interentreprises) de fournitures et équipements industriels divers",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "907482905",
-   "siret": "90748290500029",
-   "nom": "AGRIFAB02",
-   "adresse": "02240 Itancourt",
+   "siren": "798646485",
+   "siret": "79864648500036",
+   "nom": "4S SPORT (INTERSPORT)",
+   "adresse": "02200 Soissons",
    "dep": "02",
-   "taille": "",
-   "score": 8,
-   "naf": "Transformation et conservation de fruits",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "833576283",
-   "siret": "83357628300034",
-   "nom": "ANGELY TERRASSEMENT",
-   "adresse": "02300 Ognes",
-   "dep": "02",
-   "taille": "3-5",
+   "taille": "20-49",
    "score": 7,
-   "naf": "Travaux de terrassement courants et travaux préparatoires",
+   "naf": "Commerce de détail d'articles de sport en magasin spécialisé",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "489466755",
-   "siret": "48946675500118",
-   "nom": "MARRON T.P.",
-   "adresse": "02210 Oulchy-le-Château",
+   "siren": "911040046",
+   "siret": "91104004600037",
+   "nom": "SMARTDEM",
+   "adresse": "02600 Villers-Cotterêts",
    "dep": "02",
    "taille": "",
-   "score": 6,
-   "naf": "Construction de réseaux pour fluides",
+   "score": 7,
+   "naf": "Transports routiers de fret de proximité",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "527615397",
-   "siret": "52761539700041",
-   "nom": "FORGEX FRANCE",
-   "adresse": "08120 Bogny-sur-Meuse",
+   "siren": "989822960",
+   "siret": "98982296000013",
+   "nom": "JACQUESON AUTOCARS",
+   "adresse": "08300 Rethel",
    "dep": "08",
    "taille": "",
-   "score": 6,
-   "naf": "Forge, estampage, matriçage ; métallurgie des poudres",
+   "score": 7,
+   "naf": "Transports routiers réguliers de voyageurs",
    "tel": "",
    "site": ""
   },
@@ -904,6 +932,18 @@
    "site": ""
   },
   {
+   "siren": "849855044",
+   "siret": "84985504400020",
+   "nom": "LES CUISINES ARDENNAISES",
+   "adresse": "08000 Villers-Semeuse",
+   "dep": "08",
+   "taille": "",
+   "score": 6,
+   "naf": "Fabrication d'autres produits alimentaires n.c.a.",
+   "tel": "",
+   "site": ""
+  },
+  {
    "siren": "493254908",
    "siret": "49325490800145",
    "nom": "SMURFIT WESTROCK FRANCE",
@@ -916,313 +956,353 @@
    "site": ""
   },
   {
-   "siren": "480470152",
-   "siret": "48047015200137",
-   "nom": "NORAUTO FRANCE (NORAUTO)",
-   "adresse": "08000 Villers-Semeuse",
+   "siren": "925234049",
+   "siret": "92523404900029",
+   "nom": "RD ARDENNE METROPOLE (RDAM)",
+   "adresse": "08000 Charleville-Mézières",
    "dep": "08",
-   "taille": "20-49",
+   "taille": "",
    "score": 5,
+   "naf": "Transports urbains et suburbains de voyageurs",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "918862376",
+   "siret": "91886237600020",
+   "nom": "AMBULANCES DUPUIS",
+   "adresse": "02000 Laon",
+   "dep": "02",
+   "taille": "",
+   "score": 4,
+   "naf": "Ambulances",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "527615397",
+   "siret": "52761539700041",
+   "nom": "FORGEX FRANCE",
+   "adresse": "08120 Bogny-sur-Meuse",
+   "dep": "08",
+   "taille": "",
+   "score": 4,
+   "naf": "Forge, estampage, matriçage ; métallurgie des poudres",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "200102325",
+   "siret": "20010232500012",
+   "nom": "COMMUNE DE BAZEILLES (MAIRIE)",
+   "adresse": "08140 Bazeilles",
+   "dep": "08",
+   "taille": "",
+   "score": 4,
+   "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "983584202",
+   "siret": "98358420200011",
+   "nom": "FREDAUTO (ROADY)",
+   "adresse": "08600 Givet",
+   "dep": "08",
+   "taille": "",
+   "score": 4,
    "naf": "Commerce de détail d'équipements automobiles",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "347926719",
-   "siret": "34792671903195",
-   "nom": "KING JOUET",
-   "adresse": "08000 Les Ayvelles",
-   "dep": "08",
-   "taille": "",
-   "score": 4,
-   "naf": "Commerce de détail de jeux et jouets en magasin spécialisé",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "779463223",
-   "siret": "77946322300494",
-   "nom": "LA BOITE A OUTILS (L ENTREPOT DU BRICOLAGE)",
-   "adresse": "02400 Château-Thierry",
+   "siren": "944370774",
+   "siret": "94437077400019",
+   "nom": "CM",
+   "adresse": "02100 Saint-Quentin",
    "dep": "02",
-   "taille": "50-99",
+   "taille": "",
    "score": 3,
-   "naf": "Commerce de détail de quincaillerie, peintures et verres en grandes surfaces (400 m2et plus)",
+   "naf": "Autres commerces de détail en magasin non spécialisé",
    "tel": "",
    "site": ""
   },
   {
-   "siren": "799738315",
-   "siret": "79973831500172",
-   "nom": "VIMO",
-   "adresse": "02150 Sissonne",
-   "dep": "02",
-   "taille": "",
-   "score": 2,
-   "naf": "Autres commerces de détail spécialisés divers",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "921886214",
-   "siret": "92188621400037",
-   "nom": "MOBILUX CONFO DEVELOPPEMENT (CONFORAMA)",
+   "siren": "982636375",
+   "siret": "98263637500015",
+   "nom": "CAMPING ET RESIDENCE DE LOISIR LE PLAN D",
    "adresse": "08600 Givet",
    "dep": "08",
    "taille": "",
-   "score": 2,
-   "naf": "Commerce de détail de meubles",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "335581666",
-   "siret": "33558166600187",
-   "nom": "SOCIETE DES TRANSPORTS DEPARTEMENTAUX DE",
-   "adresse": "08200 Sedan",
-   "dep": "08",
-   "taille": "10-19",
-   "score": 1,
-   "naf": "Transports routiers réguliers de voyageurs",
+   "score": 3,
+   "naf": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
    "tel": "",
    "site": ""
   }
  ],
  "coords": {
+  "420559056": {
+   "adresse": "59264 Onnaing",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "665580072": {
+   "adresse": "62159 Vaulx-Vraucourt",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
   "908421779": {
    "adresse": "59552 Lambres-lez-Douai",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "665580072": {
-   "adresse": "80200 Estrées-Mons",
+  "215905993": {
+   "adresse": "59200 Tourcoing",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "948863501": {
-   "adresse": "59630 Bourbourg",
+  "334440112": {
+   "adresse": "80120 Vron",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "794551416": {
+   "adresse": "62100 Calais",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "200070993": {
+   "adresse": "80100 Abbeville",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "352711147": {
+   "adresse": "51370 Saint-Brice-Courcelles",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "323859249": {
    "adresse": "62290 Nœux-les-Mines",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "999473366": {
-   "adresse": "51100 Reims",
+  "255901506": {
+   "adresse": "59123 Zuydcoote",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "410409460": {
-   "adresse": "59115 Leers",
+  "216201087": {
+   "adresse": "62600 Berck",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "215403957": {
+   "adresse": "54000 Nancy",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "215906462": {
+   "adresse": "59290 Wasquehal",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "434040119": {
+   "adresse": "59650 Villeneuve-d'Ascq",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "180089013": {
    "adresse": "54500 Vandœuvre-lès-Nancy",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "530675222": {
-   "adresse": "62141 Évin-Malmaison",
+  "384560942": {
+   "adresse": "59260 Lezennes",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "403872757": {
+   "adresse": "59000 Lille",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "327034955": {
+   "adresse": "62128 Wancourt",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "200041960": {
+   "adresse": "59710 Pont-à-Marcq",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "490570330": {
+   "adresse": "54390 Frouard",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "817403686": {
    "adresse": "54710 Fléville-devant-Nancy",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "200005478": {
-   "adresse": "54000 Nancy",
+  "200034718": {
+   "adresse": "51300 Vitry-le-François",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "215901554": {
-   "adresse": "59210 Coudekerque-Branche",
+  "218000016": {
+   "adresse": "80100 Abbeville",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "804911592": {
-   "adresse": "62630 Étaples",
+  "215405788": {
+   "adresse": "54600 Villers-lès-Nancy",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "410206437": {
-   "adresse": "59500 Douai",
+  "891448672": {
+   "adresse": "51100 Reims",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "215900119": {
-   "adresse": "59112 Annœullin",
+  "530675222": {
+   "adresse": "62141 Évin-Malmaison",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "216206433": {
+   "adresse": "62230 Outreau",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "918967209": {
+   "adresse": "54700 Lesménils",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "841927619": {
    "adresse": "02100 Saint-Quentin",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "542065479": {
-   "adresse": "59111 Lieu-Saint-Amand",
+  "200005478": {
+   "adresse": "54000 Nancy",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "391166089": {
-   "adresse": "62160 Aix-Noulette",
+  "216200659": {
+   "adresse": "62210 Avion",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "921375614": {
+   "adresse": "02100 Saint-Quentin",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "216207712": {
+   "adresse": "62430 Sallaumines",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "320204209": {
    "adresse": "54800 Conflans-en-Jarnisy",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "519037584": {
-   "adresse": "59260 Lille",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "380368316": {
-   "adresse": "54200 Toul",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "786920306": {
-   "adresse": "62700 Bruay-la-Buissière",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "885581033": {
-   "adresse": "62137 Coulogne",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "532582541": {
-   "adresse": "62223 Athies",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "783279961": {
-   "adresse": "54200 Dommartin-lès-Toul",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "892488438": {
-   "adresse": "80470 Saint-Sauveur",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "343262622": {
-   "adresse": "54840 Gondreville",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "338650898": {
-   "adresse": "62440 Harnes",
+  "216205161": {
+   "adresse": "62190 Lillers",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "892230269": {
    "adresse": "51100 Reims",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "215405473": {
-   "adresse": "54500 Vandœuvre-lès-Nancy",
+  "410409460": {
+   "adresse": "54520 Laxou",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "482265451": {
+   "adresse": "80136 Rivery",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "288000029": {
+   "adresse": "80000 Amiens",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "338902505": {
+   "adresse": "51430 Bezannes",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "892488438": {
+   "adresse": "80470 Saint-Sauveur",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "447863036": {
+   "adresse": "51000 Châlons-en-Champagne",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "948540828": {
    "adresse": "51480 Venteuil",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "953105764": {
-   "adresse": "51520 Saint-Martin-sur-le-Pré",
+  "311550479": {
+   "adresse": "80120 Quend",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "309345643": {
-   "adresse": "80700 Roye",
+  "215402744": {
+   "adresse": "54140 Jarville-la-Malgrange",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "451321335": {
-   "adresse": "51430 Tinqueux",
+  "215106022": {
+   "adresse": "51300 Vitry-le-François",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "775688732": {
-   "adresse": "51100 Reims",
+  "301693271": {
+   "adresse": "02400 Chierry",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "330189028": {
-   "adresse": "80440 Boves",
+  "215101619": {
+   "adresse": "51350 Cormontreuil",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "812914794": {
-   "adresse": "80440 Boves",
+  "325685139": {
+   "adresse": "51210 Montmirail",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "304927072": {
-   "adresse": "51450 Bétheny",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "888525615": {
-   "adresse": "08400 Vouziers",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "537517765": {
-   "adresse": "51520 Saint-Martin-sur-le-Pré",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "351745724": {
-   "adresse": "51370 Thillois",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "510087372": {
-   "adresse": "80300 Méaulte",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "439955741": {
-   "adresse": "80830 L'Étoile",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "482265451": {
-   "adresse": "80440 Boves",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "397732132": {
-   "adresse": "02400 Bézu-Saint-Germain",
+  "317238061": {
+   "adresse": "08200 Sedan",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "780997334": {
    "adresse": "02260 La Capelle",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "900797861": {
-   "adresse": "02170 Le Nouvion-en-Thiérache",
+  "894037209": {
+   "adresse": "02300 Chauny",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "320955396": {
    "adresse": "02200 Ploisy",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "907482905": {
-   "adresse": "02240 Itancourt",
+  "798646485": {
+   "adresse": "02200 Soissons",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "833576283": {
-   "adresse": "02300 Ognes",
+  "911040046": {
+   "adresse": "02600 Villers-Cotterêts",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "489466755": {
-   "adresse": "02210 Oulchy-le-Château",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "527615397": {
-   "adresse": "08120 Bogny-sur-Meuse",
+  "989822960": {
+   "adresse": "08300 Rethel",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "344264460": {
    "adresse": "08300 Rethel",
    "source": "La Bonne Boîte v2 (recrute)"
   },
+  "849855044": {
+   "adresse": "08000 Villers-Semeuse",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
   "493254908": {
    "adresse": "08300 Rethel",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "480470152": {
-   "adresse": "08000 Villers-Semeuse",
+  "925234049": {
+   "adresse": "08000 Charleville-Mézières",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "347926719": {
-   "adresse": "08000 Les Ayvelles",
+  "918862376": {
+   "adresse": "02000 Laon",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "779463223": {
-   "adresse": "02400 Château-Thierry",
+  "527615397": {
+   "adresse": "08120 Bogny-sur-Meuse",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "799738315": {
-   "adresse": "02150 Sissonne",
+  "200102325": {
+   "adresse": "08140 Bazeilles",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "921886214": {
+  "983584202": {
    "adresse": "08600 Givet",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "335581666": {
-   "adresse": "08200 Sedan",
+  "944370774": {
+   "adresse": "02100 Saint-Quentin",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "982636375": {
+   "adresse": "08600 Givet",
    "source": "La Bonne Boîte v2 (recrute)"
   }
  },
