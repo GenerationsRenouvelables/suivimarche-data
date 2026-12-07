@@ -1,11 +1,11 @@
 {
  "_meta": {
-  "maj": "2026-11-30T19:19:26Z",
+  "maj": "2026-12-07T19:41:20Z",
   "jours": 30,
   "sources": {
    "presse": {
     "GreenUnivers": "ok (10 entrées lues)",
-    "Actu-Environnement": "ok (8 entrées lues)",
+    "Actu-Environnement": "ok (9 entrées lues)",
     "Les-EnR.eu": "ok (10 entrées lues)",
     "Révolution Énergétique": "ok (50 entrées lues)"
    },
@@ -15,34 +15,44 @@
  },
  "presse": [
   {
-   "titre": "L’autoconsommation collective prospère malgré les incertitudes fiscales",
+   "titre": "Alpiq conclut plusieurs PPA avec de plus petits acheteurs",
    "source": "GreenUnivers",
-   "date": "2026-11-30",
-   "url": "https://www.greenunivers.com/2026/11/lautoconsommation-collective-prospere-malgre-les-incertitudes-fiscales-440168/",
+   "date": "2026-12-07",
+   "url": "https://www.greenunivers.com/2026/12/alpiq-conclut-plusieurs-ppa-avec-de-plus-petits-acheteurs-440888/",
    "mots": [
-    "autoconsommation"
+    "solaire"
    ],
-   "extrait": "Le Sénat a adopté vendredi dernier la suppression de l’exonération d’accise sur l’électricité pour les opérations d’autoconsommation collective (ACC) dans le cadre de l’examen du budget. La mesure fait l’objet d’une âpre bataille entre les développeurs et les pouvoirs publics. En mars, le Conseil d’"
+   "extrait": "Le fournisseur et agrégateur Alpiq vient de conclure plusieurs PPA, en s’approvisionnant auprès de centrales éoliennes et solaires, dont L’article Alpiq conclut plusieurs PPA avec de plus petits acheteurs est apparu en premier sur GreenUnivers ."
   },
   {
-   "titre": "Décarbonation automobile : et si vos solutions faisaient la différence à EQUIP AUTO Paris 2027 ?",
-   "source": "Actu-Environnement",
-   "date": "2026-11-30",
-   "url": "https://www.actu-environnement.com/ae/pdt/equip-auto-paris-2027-decarbonation-automobile-villages-energie-flottes-economie-circulaire-1514.php4#xtor=RSS-6",
+   "titre": "TSE s’apprête à licencier les deux tiers de ses salariés",
+   "source": "GreenUnivers",
+   "date": "2026-12-07",
+   "url": "https://www.greenunivers.com/2026/12/tse-sapprete-a-licencier-les-deux-tiers-de-ses-salaries-440853/",
    "mots": [
-    "décarbonation"
+    "photovoltaïque"
    ],
-   "extrait": ""
+   "extrait": "Exclusif — Le développeur photovoltaïque TSE a annoncé en fin de semaine dernière un plan de licenciements à ses salariés. Plus de L’article TSE s’apprête à licencier les deux tiers de ses salariés est apparu en premier sur GreenUnivers ."
   },
   {
-   "titre": "Autoconsommation, stockage, optimisation : Trace Software complète son écosystème",
-   "source": "Actu-Environnement",
-   "date": "2026-11-30",
-   "url": "https://www.actu-environnement.com/ae/pdt/trace-software-autoconsommation-stockage-photovoltaique-logiciels-elec-calc-archelios-pro-1505.php4#xtor=RSS-6",
+   "titre": "Enedis contraint de déployer 20 groupes électrogènes après un incendie criminel",
+   "source": "Révolution Énergétique",
+   "date": "2026-12-05",
+   "url": "https://www.revolution-energetique.com/actus/enedis-contraint-de-deployer-20-groupes-electrogenes-apres-un-incendie-criminel/",
    "mots": [
-    "autoconsommation"
+    "enedis"
    ],
-   "extrait": "elec calc et archelios PRO, deux logiciels phares de Trace Software, n’en finissent pas d’évoluer. À EnerGaïa, l’éditeur normand présentera les dernières fonctionnalités. Objectif : la performance énergétique et économique dans un même environnement."
+   "extrait": "Les habitants de Brive-la-Gaillarde vont devoir baisser leur chauffage pendant quelques jours, à cause de l’incendie d’un poste source d’Enedis. La situation pourrait durer plusieurs […] L’article Enedis contraint de déployer 20 groupes électrogènes après un incendie criminel est apparu en premier s"
+  },
+  {
+   "titre": "Comment l’éolien secoue le marché de l’électricité en France",
+   "source": "Révolution Énergétique",
+   "date": "2026-12-02",
+   "url": "https://www.revolution-energetique.com/actus/comment-leolien-secoue-le-marche-de-lelectricite-en-france/",
+   "mots": [
+    "photovoltaïque"
+   ],
+   "extrait": "L’éolien bouleverse régulièrement le marché de l’électricité, du fait de conditions météo très variables à l’approche de l’hiver. À la manière du photovoltaïque en été, […] L’article Comment l’éolien secoue le marché de l’électricité en France est apparu en premier sur Révolution Énergétique ."
   },
   {
    "titre": "La Corse va-t-elle devenir autonome en énergie grâce à l’hydrogène vert ?",
@@ -53,16 +63,6 @@
     "décarboner"
    ],
    "extrait": "Peu ou pas connectés au réseau continental, les territoires insulaires peinent souvent à décarboner leur production d’électricité. En Corse, la clé de ce défi pourrait […] L’article La Corse va-t-elle devenir autonome en énergie grâce à l’hydrogène vert ? est apparu en premier sur Révolution Énergét"
-  },
-  {
-   "titre": "Bay Wa r.e. prépare sa première centrale solaire flottante en France",
-   "source": "GreenUnivers",
-   "date": "2026-11-27",
-   "url": "https://www.greenunivers.com/2026/11/bay-wa-r-e-prepare-sa-premiere-centrale-solaire-flottante-en-france-440015/",
-   "mots": [
-    "solaire"
-   ],
-   "extrait": "Difficultés financières de la maison-mère allemande et en France, réduction d’effectifs, des coûts, réorganisation… Ces vicissitudes n’ont pas empêché Bay Wa r.e. d’être présent cette semaine et comme chaque année au Salon des maires, avec un stand et une équipe. La filiale française a une expérienc"
   },
   {
    "titre": "Le monde ne se décarbone pas assez vite selon le dernier rapport de l’Agence internationale de l’énergie",
@@ -176,26 +176,6 @@
     "ombrière"
    ],
    "extrait": "Bordeaux multiplie ses efforts pour maximiser sa production d’électricité solaire. La ville vient d’inaugurer une ombrière photovoltaïque sur un vaste parking dédié aux transport routier. […] L’article Cette ombrière photovoltaïque géante de 22 000 m² est l’une des plus grandes de France est apparu "
-  },
-  {
-   "titre": "L’État supprime le programme d’aides aux collectivités pour la rénovation thermique des bâtiments publics",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-05",
-   "url": "https://www.revolution-energetique.com/actus/letat-supprime-le-programme-daides-aux-collectivites-pour-la-renovation-thermique-des-batiments-publics/",
-   "mots": [
-    "prime"
-   ],
-   "extrait": "Le gouvernement vient d’abandonner un programme dédié à l’accompagnement des collectivités pour la rénovation énergétique des bâtiments publics, qui avait déjà profité à presque 8000 […] L’article L’État supprime le programme d’aides aux collectivités pour la rénovation thermique des bâtiments publi"
-  },
-  {
-   "titre": "Voiture électrique : pourquoi deux conducteurs sur trois ne programment toujours pas leur recharge",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-03",
-   "url": "https://www.revolution-energetique.com/actus/voiture-electrique-pourquoi-deux-conducteurs-sur-trois-ne-programment-toujours-pas-leur-recharge/",
-   "mots": [
-    "enedis"
-   ],
-   "extrait": "La part des conducteurs de voitures électriques qui programment leur recharge à domicile ne décolle pas, selon une enquête d’Enedis. Un curieux comportement, alors que […] L’article Voiture électrique : pourquoi deux conducteurs sur trois ne programment toujours pas leur recharge est apparu en premi"
   }
  ],
  "recrutent": [
@@ -208,6 +188,18 @@
    "taille": "2000-4999",
    "score": 87,
    "naf": "Construction de véhicules automobiles",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "665580072",
+   "siret": "66558007200197",
+   "nom": "BONDUELLE EUROPE LONG LIFE",
+   "adresse": "80200 Estrées-Mons",
+   "dep": "80",
+   "taille": "",
+   "score": 87,
+   "naf": "Autre transformation et conservation de légumes",
    "tel": "",
    "site": ""
   },
@@ -249,11 +241,11 @@
   },
   {
    "siren": "665580072",
-   "siret": "66558007200197",
-   "nom": "BONDUELLE EUROPE LONG LIFE",
+   "siret": "66558007200288",
+   "nom": "BONDUELLE EUROPE LONG LIFE (BELL)",
    "adresse": "80200 Estrées-Mons",
    "dep": "80",
-   "taille": "",
+   "taille": "500-999",
    "score": 82,
    "naf": "Autre transformation et conservation de légumes",
    "tel": "",
@@ -484,18 +476,6 @@
    "taille": "250-499",
    "score": 60,
    "naf": "Administration publique générale",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "665580072",
-   "siret": "66558007200288",
-   "nom": "BONDUELLE EUROPE LONG LIFE (BELL)",
-   "adresse": "80200 Estrées-Mons",
-   "dep": "80",
-   "taille": "500-999",
-   "score": 59,
-   "naf": "Autre transformation et conservation de légumes",
    "tel": "",
    "site": ""
   },
@@ -1046,7 +1026,7 @@
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "665580072": {
-   "adresse": "62159 Vaulx-Vraucourt",
+   "adresse": "80200 Estrées-Mons",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "908421779": {
