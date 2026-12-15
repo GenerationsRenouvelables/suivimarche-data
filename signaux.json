@@ -1,11 +1,11 @@
 {
  "_meta": {
-  "maj": "2026-12-07T19:41:20Z",
+  "maj": "2026-12-15T01:53:28Z",
   "jours": 30,
   "sources": {
    "presse": {
     "GreenUnivers": "ok (10 entrées lues)",
-    "Actu-Environnement": "ok (9 entrées lues)",
+    "Actu-Environnement": "ok (7 entrées lues)",
     "Les-EnR.eu": "ok (10 entrées lues)",
     "Révolution Énergétique": "ok (50 entrées lues)"
    },
@@ -15,24 +15,35 @@
  },
  "presse": [
   {
-   "titre": "Alpiq conclut plusieurs PPA avec de plus petits acheteurs",
+   "titre": "L’échelonnement des arrêts des centrales au menu du CSE",
    "source": "GreenUnivers",
-   "date": "2026-12-07",
-   "url": "https://www.greenunivers.com/2026/12/alpiq-conclut-plusieurs-ppa-avec-de-plus-petits-acheteurs-440888/",
+   "date": "2026-12-14",
+   "url": "https://www.greenunivers.com/2026/12/lechelonnement-des-arrets-des-centrales-au-menu-du-cse-441515/",
    "mots": [
     "solaire"
    ],
-   "extrait": "Le fournisseur et agrégateur Alpiq vient de conclure plusieurs PPA, en s’approvisionnant auprès de centrales éoliennes et solaires, dont L’article Alpiq conclut plusieurs PPA avec de plus petits acheteurs est apparu en premier sur GreenUnivers ."
+   "extrait": "De nouveaux textes s’ajoutent pour examen au Conseil supérieur de l’énergie du 17 décembre prochain. Le plus attendu relève des échelonnements d’arrêts de centrales solaires et éoliennes pour la gestion des prix négatifs de l’électricité. RTE alerte L’article L’échelonnement des arrêts des centrales"
   },
   {
-   "titre": "TSE s’apprête à licencier les deux tiers de ses salariés",
-   "source": "GreenUnivers",
-   "date": "2026-12-07",
-   "url": "https://www.greenunivers.com/2026/12/tse-sapprete-a-licencier-les-deux-tiers-de-ses-salaries-440853/",
+   "titre": "Hybridation : la CRE valide la hausse du seuil de raccordement à 25 MW et demande l'étude d'autres extensions",
+   "source": "Actu-Environnement",
+   "date": "2026-12-14",
+   "url": "https://www.actu-environnement.com/ae/news/cre-hybridation-raccordement-25mw-hta-48924.php4#xtor=RSS-6",
    "mots": [
-    "photovoltaïque"
+    "extension",
+    "raccordement"
    ],
-   "extrait": "Exclusif — Le développeur photovoltaïque TSE a annoncé en fin de semaine dernière un plan de licenciements à ses salariés. Plus de L’article TSE s’apprête à licencier les deux tiers de ses salariés est apparu en premier sur GreenUnivers ."
+   "extrait": "Sans surprise, la Commission de régulation de l'énergie (CRE) est favorable au projet d'arrêté permettant le raccordement dérogatoire des installations hybrides, comprenant production et stockage, jusqu'à 25 mégawatts sur le réseau de distribution..."
+  },
+  {
+   "titre": "Les contrats solaires de la discorde vont-ils être résiliés ?",
+   "source": "Révolution Énergétique",
+   "date": "2026-12-10",
+   "url": "https://www.revolution-energetique.com/actus/les-contrats-solaires-de-la-discorde-vont-ils-etre-resilies/",
+   "mots": [
+    "solaire"
+   ],
+   "extrait": "Le Sénat et le gouvernement se livrent une bataille frontale sur le sujet des contrats solaires accordés entre 2006 et 2010. Alors destinés à encourager […] L’article Les contrats solaires de la discorde vont-ils être résiliés ? est apparu en premier sur Révolution Énergétique ."
   },
   {
    "titre": "Enedis contraint de déployer 20 groupes électrogènes après un incendie criminel",
@@ -114,68 +125,6 @@
     "solaire"
    ],
    "extrait": "Le fabricant de batteries solaires prêtes à brancher Zendure a lancé le 12 novembre sa campagne Black Friday en France. Jusqu’au 7 décembre 2026, cinq […] L’article Black Friday 2026 : Zendure offre des accessoires indispensables avec ses batteries est apparu en premier sur Révolution Énergétique ."
-  },
-  {
-   "titre": "Un million d’euros de préjudice : les vols de câbles se multiplient sur les centrales photovoltaïques",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-14",
-   "url": "https://www.revolution-energetique.com/actus/un-million-deuros-de-prejudice-les-vols-de-cables-se-multiplient-sur-les-centrales-photovoltaiques/",
-   "mots": [
-    "photovoltaïque"
-   ],
-   "extrait": "Les centrales photovoltaïques sont plus que jamais la cible des voleurs de métaux, alors que le cours du cuivre approche dangereusement les 14 000 dollars […] L’article Un million d’euros de préjudice : les vols de câbles se multiplient sur les centrales photovoltaïques est apparu en premier sur Rév"
-  },
-  {
-   "titre": "Quel budget prévoir pour le prix d’une PAC air-eau en rénovation thermique ?",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-13",
-   "url": "https://www.revolution-energetique.com/actus/quel-budget-prevoir-pour-le-prix-dune-pac-air-eau-en-renovation-thermique/",
-   "mots": [
-    "décarbonation"
-   ],
-   "extrait": "S’engager dans la décarbonation de son habitat exige de bien anticiper son budget de chauffage. Pour ne plus dépendre des énergies fossiles sereinement, déterminer avec […] L’article Quel budget prévoir pour le prix d’une PAC air-eau en rénovation thermique ? est apparu en premier sur Révolution Éne"
-  },
-  {
-   "titre": "Démarrages et arrêts brutaux des parcs éoliens et solaires : RTE veut les empêcher",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-12",
-   "url": "https://www.revolution-energetique.com/actus/demarrages-et-arrets-brutaux-des-parcs-eoliens-et-solaires-rte-veut-les-empecher/",
-   "mots": [
-    "solaire"
-   ],
-   "extrait": "Lorsque les prix de l’électricité sur les marchés passent en négatif ou redeviennent positifs, des centaines de parcs solaires et éoliens se déconnectent ou reconnectent […] L’article Démarrages et arrêts brutaux des parcs éoliens et solaires : RTE veut les empêcher est apparu en premier sur Révolut"
-  },
-  {
-   "titre": "Son réseau électrique ne suit pas, la Chine réduit la cadence sur les éoliennes et centrales solaires",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-10",
-   "url": "https://www.revolution-energetique.com/actus/son-reseau-electrique-ne-suit-pas-la-chine-reduit-la-cadence-sur-les-eoliennes-et-centrales-solaires/",
-   "mots": [
-    "solaire"
-   ],
-   "extrait": "La transition énergétique est loin d’être un long fleuve tranquille. Après une excellente année 2025 en matière de déploiement de nouvelles capacités de production d’électricité […] L’article Son réseau électrique ne suit pas, la Chine réduit la cadence sur les éoliennes et centrales solaires est ap"
-  },
-  {
-   "titre": "Pour gagner en flexibilité sur le réseau électrique, RTE et Enedis testent un portail commun",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-09",
-   "url": "https://www.revolution-energetique.com/actus/pour-gagner-en-flexibilite-sur-le-reseau-electrique-rte-et-enedis-testent-un-portail-commun/",
-   "mots": [
-    "enedis"
-   ],
-   "extrait": "RTE et Enedis ont choisi dix départements du Sud-Ouest pour tester leur portail commun de flexibilités et y experimenter sur les deux réseaux les modulations […] L’article Pour gagner en flexibilité sur le réseau électrique, RTE et Enedis testent un portail commun est apparu en premier sur Révolutio"
-  },
-  {
-   "titre": "Cette ombrière photovoltaïque géante de 22 000 m² est l’une des plus grandes de France",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-08",
-   "url": "https://www.revolution-energetique.com/actus/cette-ombriere-photovoltaique-geante-de-22-000-m%c2%b2-est-lune-des-plus-grandes-de-france/",
-   "mots": [
-    "photovoltaïque",
-    "solaire",
-    "ombrière"
-   ],
-   "extrait": "Bordeaux multiplie ses efforts pour maximiser sa production d’électricité solaire. La ville vient d’inaugurer une ombrière photovoltaïque sur un vaste parking dédié aux transport routier. […] L’article Cette ombrière photovoltaïque géante de 22 000 m² est l’une des plus grandes de France est apparu "
   }
  ],
  "recrutent": [
@@ -188,30 +137,6 @@
    "taille": "2000-4999",
    "score": 87,
    "naf": "Construction de véhicules automobiles",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "665580072",
-   "siret": "66558007200197",
-   "nom": "BONDUELLE EUROPE LONG LIFE",
-   "adresse": "80200 Estrées-Mons",
-   "dep": "80",
-   "taille": "",
-   "score": 87,
-   "naf": "Autre transformation et conservation de légumes",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "665580072",
-   "siret": "66558007200247",
-   "nom": "BONDUELLE EUROPE LONG LIFE",
-   "adresse": "62159 Vaulx-Vraucourt",
-   "dep": "62",
-   "taille": "100-199",
-   "score": 84,
-   "naf": "Autre transformation et conservation de légumes",
    "tel": "",
    "site": ""
   },
@@ -241,11 +166,11 @@
   },
   {
    "siren": "665580072",
-   "siret": "66558007200288",
-   "nom": "BONDUELLE EUROPE LONG LIFE (BELL)",
+   "siret": "66558007200197",
+   "nom": "BONDUELLE EUROPE LONG LIFE",
    "adresse": "80200 Estrées-Mons",
    "dep": "80",
-   "taille": "500-999",
+   "taille": "",
    "score": 82,
    "naf": "Autre transformation et conservation de légumes",
    "tel": "",
@@ -408,6 +333,18 @@
    "site": ""
   },
   {
+   "siren": "665580072",
+   "siret": "66558007200247",
+   "nom": "BONDUELLE EUROPE LONG LIFE",
+   "adresse": "62159 Vaulx-Vraucourt",
+   "dep": "62",
+   "taille": "100-199",
+   "score": 66,
+   "naf": "Autre transformation et conservation de légumes",
+   "tel": "",
+   "site": ""
+  },
+  {
    "siren": "327034955",
    "siret": "32703495500051",
    "nom": "CL NORD",
@@ -468,6 +405,30 @@
    "site": ""
   },
   {
+   "siren": "325685139",
+   "siret": "32568513900017",
+   "nom": "AXON CABLE",
+   "adresse": "51210 Montmirail",
+   "dep": "51",
+   "taille": "500-999",
+   "score": 60,
+   "naf": "Fabrication de composants électroniques",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "180089013",
+   "siret": "18008901303894",
+   "nom": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIF (CNRS MOY1800 HAUTS-DE-FRANCE)",
+   "adresse": "59800 Lille",
+   "dep": "59",
+   "taille": "500-999",
+   "score": 60,
+   "naf": "Recherche-développement en sciences humaines et sociales",
+   "tel": "",
+   "site": ""
+  },
+  {
    "siren": "218000016",
    "siret": "21800001600012",
    "nom": "COMMUNE D'ABBEVILLE (MAIRIE)",
@@ -476,6 +437,18 @@
    "taille": "250-499",
    "score": 60,
    "naf": "Administration publique générale",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "665580072",
+   "siret": "66558007200288",
+   "nom": "BONDUELLE EUROPE LONG LIFE (BELL)",
+   "adresse": "80200 Estrées-Mons",
+   "dep": "80",
+   "taille": "500-999",
+   "score": 59,
+   "naf": "Autre transformation et conservation de légumes",
    "tel": "",
    "site": ""
   },
@@ -536,18 +509,6 @@
    "taille": "",
    "score": 56,
    "naf": "Transports routiers de fret de proximité",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "180089013",
-   "siret": "18008901303894",
-   "nom": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIF (CNRS MOY1800 HAUTS-DE-FRANCE)",
-   "adresse": "59800 Lille",
-   "dep": "59",
-   "taille": "500-999",
-   "score": 56,
-   "naf": "Recherche-développement en sciences humaines et sociales",
    "tel": "",
    "site": ""
   },
@@ -768,6 +729,18 @@
    "site": ""
   },
   {
+   "siren": "317238061",
+   "siret": "31723806100285",
+   "nom": "BOUCHERS SERVICES",
+   "adresse": "08200 Sedan",
+   "dep": "08",
+   "taille": "50-99",
+   "score": 35,
+   "naf": "Transformation et conservation de la viande de boucherie",
+   "tel": "",
+   "site": ""
+  },
+  {
    "siren": "215106022",
    "siret": "21510602200019",
    "nom": "COMMUNE DE VITRY LE FRANCOIS (MAIRIE)",
@@ -804,37 +777,13 @@
    "site": ""
   },
   {
-   "siren": "325685139",
-   "siret": "32568513900017",
-   "nom": "AXON CABLE",
-   "adresse": "51210 Montmirail",
-   "dep": "51",
-   "taille": "500-999",
-   "score": 30,
-   "naf": "Fabrication de composants électroniques",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "317238061",
-   "siret": "31723806100285",
-   "nom": "BOUCHERS SERVICES",
-   "adresse": "08200 Sedan",
-   "dep": "08",
-   "taille": "50-99",
-   "score": 19,
-   "naf": "Transformation et conservation de la viande de boucherie",
-   "tel": "",
-   "site": ""
-  },
-  {
    "siren": "780997334",
    "siret": "78099733400039",
    "nom": "LABONOR - LABORATOIRE INTERPROFESSIONNEL",
    "adresse": "02260 La Capelle",
    "dep": "02",
    "taille": "",
-   "score": 12,
+   "score": 15,
    "naf": "Analyses, essais et inspections techniques",
    "tel": "",
    "site": ""
@@ -912,18 +861,6 @@
    "site": ""
   },
   {
-   "siren": "849855044",
-   "siret": "84985504400020",
-   "nom": "LES CUISINES ARDENNAISES",
-   "adresse": "08000 Villers-Semeuse",
-   "dep": "08",
-   "taille": "",
-   "score": 6,
-   "naf": "Fabrication d'autres produits alimentaires n.c.a.",
-   "tel": "",
-   "site": ""
-  },
-  {
    "siren": "493254908",
    "siret": "49325490800145",
    "nom": "SMURFIT WESTROCK FRANCE",
@@ -956,18 +893,6 @@
    "taille": "",
    "score": 4,
    "naf": "Ambulances",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "527615397",
-   "siret": "52761539700041",
-   "nom": "FORGEX FRANCE",
-   "adresse": "08120 Bogny-sur-Meuse",
-   "dep": "08",
-   "taille": "",
-   "score": 4,
-   "naf": "Forge, estampage, matriçage ; métallurgie des poudres",
    "tel": "",
    "site": ""
   },
@@ -1008,6 +933,18 @@
    "site": ""
   },
   {
+   "siren": "527615397",
+   "siret": "52761539700041",
+   "nom": "FORGEX FRANCE",
+   "adresse": "08120 Bogny-sur-Meuse",
+   "dep": "08",
+   "taille": "",
+   "score": 3,
+   "naf": "Forge, estampage, matriçage ; métallurgie des poudres",
+   "tel": "",
+   "site": ""
+  },
+  {
    "siren": "982636375",
    "siret": "98263637500015",
    "nom": "CAMPING ET RESIDENCE DE LOISIR LE PLAN D",
@@ -1018,15 +955,23 @@
    "naf": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
    "tel": "",
    "site": ""
+  },
+  {
+   "siren": "849855044",
+   "siret": "84985504400020",
+   "nom": "LES CUISINES ARDENNAISES",
+   "adresse": "08000 Villers-Semeuse",
+   "dep": "08",
+   "taille": "",
+   "score": 2,
+   "naf": "Fabrication d'autres produits alimentaires n.c.a.",
+   "tel": "",
+   "site": ""
   }
  ],
  "coords": {
   "420559056": {
    "adresse": "59264 Onnaing",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "665580072": {
-   "adresse": "80200 Estrées-Mons",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "908421779": {
@@ -1035,6 +980,10 @@
   },
   "215905993": {
    "adresse": "59200 Tourcoing",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "665580072": {
+   "adresse": "80200 Estrées-Mons",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "334440112": {
@@ -1107,6 +1056,10 @@
   },
   "200034718": {
    "adresse": "51300 Vitry-le-François",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "325685139": {
+   "adresse": "51210 Montmirail",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "218000016": {
@@ -1201,6 +1154,10 @@
    "adresse": "54140 Jarville-la-Malgrange",
    "source": "La Bonne Boîte v2 (recrute)"
   },
+  "317238061": {
+   "adresse": "08200 Sedan",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
   "215106022": {
    "adresse": "51300 Vitry-le-François",
    "source": "La Bonne Boîte v2 (recrute)"
@@ -1211,14 +1168,6 @@
   },
   "215101619": {
    "adresse": "51350 Cormontreuil",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "325685139": {
-   "adresse": "51210 Montmirail",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "317238061": {
-   "adresse": "08200 Sedan",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "780997334": {
@@ -1249,10 +1198,6 @@
    "adresse": "08300 Rethel",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "849855044": {
-   "adresse": "08000 Villers-Semeuse",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
   "493254908": {
    "adresse": "08300 Rethel",
    "source": "La Bonne Boîte v2 (recrute)"
@@ -1263,10 +1208,6 @@
   },
   "918862376": {
    "adresse": "02000 Laon",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "527615397": {
-   "adresse": "08120 Bogny-sur-Meuse",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "200102325": {
@@ -1281,8 +1222,16 @@
    "adresse": "02100 Saint-Quentin",
    "source": "La Bonne Boîte v2 (recrute)"
   },
+  "527615397": {
+   "adresse": "08120 Bogny-sur-Meuse",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
   "982636375": {
    "adresse": "08600 Givet",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "849855044": {
+   "adresse": "08000 Villers-Semeuse",
    "source": "La Bonne Boîte v2 (recrute)"
   }
  },
