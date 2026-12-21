@@ -1,11 +1,11 @@
 {
  "_meta": {
-  "maj": "2026-12-15T01:53:28Z",
+  "maj": "2026-12-21T15:30:46Z",
   "jours": 30,
   "sources": {
    "presse": {
-    "GreenUnivers": "ok (10 entrées lues)",
-    "Actu-Environnement": "ok (7 entrées lues)",
+    "GreenUnivers": "ok (0 entrées lues)",
+    "Actu-Environnement": "erreur: <urlopen error timed out>",
     "Les-EnR.eu": "ok (10 entrées lues)",
     "Révolution Énergétique": "ok (50 entrées lues)"
    },
@@ -15,25 +15,34 @@
  },
  "presse": [
   {
-   "titre": "L’échelonnement des arrêts des centrales au menu du CSE",
-   "source": "GreenUnivers",
-   "date": "2026-12-14",
-   "url": "https://www.greenunivers.com/2026/12/lechelonnement-des-arrets-des-centrales-au-menu-du-cse-441515/",
+   "titre": "Avec les Anker Solix Solarbank Max AC et XE, la maison profite de l’énergie solaire même la nuit",
+   "source": "Révolution Énergétique",
+   "date": "2026-12-21",
+   "url": "https://www.revolution-energetique.com/actus/avec-les-anker-solix-solarbank-max-ac-et-xe-la-maison-profite-de-lenergie-solaire-meme-la-nuit/",
    "mots": [
     "solaire"
    ],
-   "extrait": "De nouveaux textes s’ajoutent pour examen au Conseil supérieur de l’énergie du 17 décembre prochain. Le plus attendu relève des échelonnements d’arrêts de centrales solaires et éoliennes pour la gestion des prix négatifs de l’électricité. RTE alerte L’article L’échelonnement des arrêts des centrales"
+   "extrait": "Produire son électricité sur son toit est devenu courant. La conserver pour l’utiliser quand on en a besoin, le soir, la nuit ou pendant une […] L’article Avec les Anker Solix Solarbank Max AC et XE, la maison profite de l’énergie solaire même la nuit est apparu en premier sur Révolution Énergétique"
   },
   {
-   "titre": "Hybridation : la CRE valide la hausse du seuil de raccordement à 25 MW et demande l'étude d'autres extensions",
-   "source": "Actu-Environnement",
-   "date": "2026-12-14",
-   "url": "https://www.actu-environnement.com/ae/news/cre-hybridation-raccordement-25mw-hta-48924.php4#xtor=RSS-6",
+   "titre": "Que reste-t-il pour l’énergie après le passage en force du budget 2027 ?",
+   "source": "Révolution Énergétique",
+   "date": "2026-12-20",
+   "url": "https://www.revolution-energetique.com/actus/que-reste-t-il-pour-lenergie-apres-le-passage-en-force-du-budget-2027/",
    "mots": [
-    "extension",
-    "raccordement"
+    "solaire"
    ],
-   "extrait": "Sans surprise, la Commission de régulation de l'énergie (CRE) est favorable au projet d'arrêté permettant le raccordement dérogatoire des installations hybrides, comprenant production et stockage, jusqu'à 25 mégawatts sur le réseau de distribution..."
+   "extrait": "Dans les grandes lignes, et à la suite du 49.3, le budget 2027 du gouvernement acte plusieurs changements majeurs : résiliation des ruineux contrats solaires […] L’article Que reste-t-il pour l’énergie après le passage en force du budget 2027 ? est apparu en premier sur Révolution Énergétique ."
+  },
+  {
+   "titre": "Pourquoi l’hyper électrification de la France inquiète le Médiateur de l’énergie",
+   "source": "Révolution Énergétique",
+   "date": "2026-12-18",
+   "url": "https://www.revolution-energetique.com/actus/pourquoi-lhyper-electrification-de-la-france-inquiete-le-mediateur-de-lenergie/",
+   "mots": [
+    "décarbonation"
+   ],
+   "extrait": "La politique française d’électrification va-t-elle renforcer les clivages sociaux ? Alors que la France hausse la cadence pour espérer une décarbonation grâce aux électrons, ce […] L’article Pourquoi l’hyper électrification de la France inquiète le Médiateur de l’énergie est apparu en premier sur Ré"
   },
   {
    "titre": "Les contrats solaires de la discorde vont-ils être résiliés ?",
@@ -94,52 +103,9 @@
     "solaire"
    ],
    "extrait": "Le Black Friday fait tomber la Solarbank 2 E1600 Plus d’Anker à 579 € sur Amazon. Cette batterie de 1,6 kWh embarque son propre micro-onduleur. […] L’article Black Friday : la batterie solaire Anker Solarbank 2 Plus chute à 579 € sur Amazon est apparu en premier sur Révolution Énergétique ."
-  },
-  {
-   "titre": "Heures creuses : il y en aura moins la nuit pour 10 millions d’abonnés à l’électricité",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-18",
-   "url": "https://www.revolution-energetique.com/actus/heures-creuses-il-y-en-aura-moins-la-nuit-pour-10-millions-dabonnes-a-lelectricite/",
-   "mots": [
-    "enedis"
-   ],
-   "extrait": "Au 1ᵉʳ décembre, Enedis va changer les heures creuses de 9,3 millions de clients pour en placer une partie l’après-midi en été pendant la cloche […] L’article Heures creuses : il y en aura moins la nuit pour 10 millions d’abonnés à l’électricité est apparu en premier sur Révolution Énergétique ."
-  },
-  {
-   "titre": "Comment calculer son taux d’autoconsommation avant d’installer une batterie solaire ?",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-18",
-   "url": "https://www.revolution-energetique.com/actus/comment-calculer-son-taux-dautoconsommation-avant-dinstaller-une-batterie-solaire/",
-   "mots": [
-    "solaire",
-    "autoconsommation"
-   ],
-   "extrait": "Le calcul tient en une ligne : (production − électricité injectée) ÷ production, sur 12 mois, puis mois par mois. La production se lit sur l’onduleur. […] L’article Comment calculer son taux d’autoconsommation avant d’installer une batterie solaire ? est apparu en premier sur Révolution Énergétique "
-  },
-  {
-   "titre": "Black Friday 2026 : Zendure offre des accessoires indispensables avec ses batteries",
-   "source": "Révolution Énergétique",
-   "date": "2026-11-16",
-   "url": "https://www.revolution-energetique.com/actus/black-friday-2026-zendure-offre-des-accessoires-indispensables-avec-ses-batteries/",
-   "mots": [
-    "solaire"
-   ],
-   "extrait": "Le fabricant de batteries solaires prêtes à brancher Zendure a lancé le 12 novembre sa campagne Black Friday en France. Jusqu’au 7 décembre 2026, cinq […] L’article Black Friday 2026 : Zendure offre des accessoires indispensables avec ses batteries est apparu en premier sur Révolution Énergétique ."
   }
  ],
  "recrutent": [
-  {
-   "siren": "420559056",
-   "siret": "42055905600031",
-   "nom": "TOYOTA MOTOR MANUFACTURING FRANCE",
-   "adresse": "59264 Onnaing",
-   "dep": "59",
-   "taille": "2000-4999",
-   "score": 87,
-   "naf": "Construction de véhicules automobiles",
-   "tel": "",
-   "site": ""
-  },
   {
    "siren": "908421779",
    "siret": "90842177900020",
@@ -149,6 +115,18 @@
    "taille": "10-19",
    "score": 83,
    "naf": "Fabrication de piles et d'accumulateurs électriques",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "420559056",
+   "siret": "42055905600031",
+   "nom": "TOYOTA MOTOR MANUFACTURING FRANCE",
+   "adresse": "59264 Onnaing",
+   "dep": "59",
+   "taille": "2000-4999",
+   "score": 82,
+   "naf": "Construction de véhicules automobiles",
    "tel": "",
    "site": ""
   },
@@ -405,30 +383,6 @@
    "site": ""
   },
   {
-   "siren": "325685139",
-   "siret": "32568513900017",
-   "nom": "AXON CABLE",
-   "adresse": "51210 Montmirail",
-   "dep": "51",
-   "taille": "500-999",
-   "score": 60,
-   "naf": "Fabrication de composants électroniques",
-   "tel": "",
-   "site": ""
-  },
-  {
-   "siren": "180089013",
-   "siret": "18008901303894",
-   "nom": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIF (CNRS MOY1800 HAUTS-DE-FRANCE)",
-   "adresse": "59800 Lille",
-   "dep": "59",
-   "taille": "500-999",
-   "score": 60,
-   "naf": "Recherche-développement en sciences humaines et sociales",
-   "tel": "",
-   "site": ""
-  },
-  {
    "siren": "218000016",
    "siret": "21800001600012",
    "nom": "COMMUNE D'ABBEVILLE (MAIRIE)",
@@ -509,6 +463,18 @@
    "taille": "",
    "score": 56,
    "naf": "Transports routiers de fret de proximité",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "180089013",
+   "siret": "18008901303894",
+   "nom": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIF (CNRS MOY1800 HAUTS-DE-FRANCE)",
+   "adresse": "59800 Lille",
+   "dep": "59",
+   "taille": "500-999",
+   "score": 56,
+   "naf": "Recherche-développement en sciences humaines et sociales",
    "tel": "",
    "site": ""
   },
@@ -777,13 +743,25 @@
    "site": ""
   },
   {
+   "siren": "325685139",
+   "siret": "32568513900017",
+   "nom": "AXON CABLE",
+   "adresse": "51210 Montmirail",
+   "dep": "51",
+   "taille": "500-999",
+   "score": 30,
+   "naf": "Fabrication de composants électroniques",
+   "tel": "",
+   "site": ""
+  },
+  {
    "siren": "780997334",
    "siret": "78099733400039",
    "nom": "LABONOR - LABORATOIRE INTERPROFESSIONNEL",
    "adresse": "02260 La Capelle",
    "dep": "02",
    "taille": "",
-   "score": 15,
+   "score": 12,
    "naf": "Analyses, essais et inspections techniques",
    "tel": "",
    "site": ""
@@ -861,18 +839,6 @@
    "site": ""
   },
   {
-   "siren": "493254908",
-   "siret": "49325490800145",
-   "nom": "SMURFIT WESTROCK FRANCE",
-   "adresse": "08300 Rethel",
-   "dep": "08",
-   "taille": "100-199",
-   "score": 5,
-   "naf": "Fabrication de carton ondulé",
-   "tel": "",
-   "site": ""
-  },
-  {
    "siren": "925234049",
    "siret": "92523404900029",
    "nom": "RD ARDENNE METROPOLE (RDAM)",
@@ -893,6 +859,18 @@
    "taille": "",
    "score": 4,
    "naf": "Ambulances",
+   "tel": "",
+   "site": ""
+  },
+  {
+   "siren": "493254908",
+   "siret": "49325490800145",
+   "nom": "SMURFIT WESTROCK FRANCE",
+   "adresse": "08300 Rethel",
+   "dep": "08",
+   "taille": "100-199",
+   "score": 4,
+   "naf": "Fabrication de carton ondulé",
    "tel": "",
    "site": ""
   },
@@ -970,12 +948,12 @@
   }
  ],
  "coords": {
-  "420559056": {
-   "adresse": "59264 Onnaing",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
   "908421779": {
    "adresse": "59552 Lambres-lez-Douai",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "420559056": {
+   "adresse": "59264 Onnaing",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "215905993": {
@@ -1056,10 +1034,6 @@
   },
   "200034718": {
    "adresse": "51300 Vitry-le-François",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
-  "325685139": {
-   "adresse": "51210 Montmirail",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "218000016": {
@@ -1170,6 +1144,10 @@
    "adresse": "51350 Cormontreuil",
    "source": "La Bonne Boîte v2 (recrute)"
   },
+  "325685139": {
+   "adresse": "51210 Montmirail",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
   "780997334": {
    "adresse": "02260 La Capelle",
    "source": "La Bonne Boîte v2 (recrute)"
@@ -1198,16 +1176,16 @@
    "adresse": "08300 Rethel",
    "source": "La Bonne Boîte v2 (recrute)"
   },
-  "493254908": {
-   "adresse": "08300 Rethel",
-   "source": "La Bonne Boîte v2 (recrute)"
-  },
   "925234049": {
    "adresse": "08000 Charleville-Mézières",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "918862376": {
    "adresse": "02000 Laon",
+   "source": "La Bonne Boîte v2 (recrute)"
+  },
+  "493254908": {
+   "adresse": "08300 Rethel",
    "source": "La Bonne Boîte v2 (recrute)"
   },
   "200102325": {
