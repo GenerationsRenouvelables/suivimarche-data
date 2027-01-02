@@ -1,7 +1,7 @@
 {
- "maj": "2027-01-01T14:51:55+00:00",
+ "maj": "2027-01-02T13:29:45+00:00",
  "n": 30,
- "n_ko": 3,
+ "n_ko": 4,
  "n_partiel": 0,
  "res": {
   "odre": {
@@ -9,7 +9,7 @@
    "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/registre-national-installation-production-stockage-electricite-agrege/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 737,
+   "ms": 1134,
    "msg": "HTTP 200",
    "vital": true
   },
@@ -18,19 +18,19 @@
    "url": "https://opendata.enedis.fr/api/explore/v2.1/catalog/datasets/parc-des-installations-de-production-raccordees-par-departement/records?limit=1",
    "ok": false,
    "code": 404,
-   "ms": 276,
+   "ms": 464,
    "msg": "HTTP 404 : page HTML",
    "vital": true,
    "essais": 2,
    "ko_depuis": "2027-01-01",
-   "ko_jours": 1
+   "ko_jours": 2
   },
   "eco": {
    "lbl": "éCO2mix régional (RTE)",
    "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-regional-cons-def/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 667,
+   "ms": 1000,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -39,7 +39,7 @@
    "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/parc-regional-annuel-prod-eolien-solaire/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 740,
+   "ms": 1434,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -48,7 +48,7 @@
    "url": "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/f8f0700f-806c-40a7-83b1-f21cf507e7c4",
    "ok": true,
    "code": 200,
-   "ms": 1471,
+   "ms": 2013,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -57,7 +57,7 @@
    "url": "https://recherche-entreprises.api.gouv.fr/search?q=agriwatt&per_page=1",
    "ok": true,
    "code": 200,
-   "ms": 837,
+   "ms": 1433,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -66,7 +66,7 @@
    "url": "https://data.ademe.fr/data-fair/api/v1/datasets/bilan-ges/lines?size=1",
    "ok": true,
    "code": 200,
-   "ms": 452,
+   "ms": 984,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -75,7 +75,7 @@
    "url": "https://data.ademe.fr/data-fair/api/v1/datasets/liste-des-entreprises-rge-2/lines?size=1",
    "ok": true,
    "code": 200,
-   "ms": 460,
+   "ms": 880,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -84,7 +84,7 @@
    "url": "https://data.ademe.fr/data-fair/api/v1/datasets/les-aides-financieres-de-l%27ademe/lines?size=1",
    "ok": true,
    "code": 200,
-   "ms": 1095,
+   "ms": 899,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -93,7 +93,7 @@
    "url": "https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 999,
+   "ms": 890,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -102,7 +102,7 @@
    "url": "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-annuaire-education/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 452,
+   "ms": 1221,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -111,7 +111,7 @@
    "url": "https://bodacc-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/annonces-commerciales/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 267,
+   "ms": 683,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -120,7 +120,7 @@
    "url": "https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 356,
+   "ms": 795,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -129,7 +129,7 @@
    "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 625,
+   "ms": 795,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -138,7 +138,7 @@
    "url": "https://equipements.sports.gouv.fr/api/explore/v2.1/catalog/datasets/data-es/records?limit=1",
    "ok": true,
    "code": 200,
-   "ms": 537,
+   "ms": 1167,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -147,7 +147,7 @@
    "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Agriwatt&language=fr&format=json&limit=1",
    "ok": true,
    "code": 200,
-   "ms": 634,
+   "ms": 625,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -155,48 +155,44 @@
    "lbl": "Overpass (OpenStreetMap)",
    "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A10%5D%3Bnode%281%29%3Bout%3B",
    "ok": true,
-   "code": null,
-   "ms": 198,
-   "msg": "indisponible à cet instant, un autre serveur Overpass répond : <urlopen error [Errno 101] Network is unreachable>",
-   "vital": false,
-   "essais": 2
+   "code": 200,
+   "ms": 794,
+   "msg": "HTTP 200",
+   "vital": false
   },
   "overpass2": {
    "lbl": "Overpass, serveur z (overpass-api.de)",
    "url": "https://z.overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A10%5D%3Bnode%281%29%3Bout%3B",
    "ok": true,
-   "code": null,
-   "ms": 100,
-   "msg": "indisponible à cet instant, un autre serveur Overpass répond : <urlopen error [Errno 101] Network is unreachable>",
-   "vital": false,
-   "essais": 2
+   "code": 200,
+   "ms": 713,
+   "msg": "HTTP 200",
+   "vital": false
   },
   "overpass3": {
    "lbl": "Overpass, serveur lz4 (overpass-api.de)",
    "url": "https://lz4.overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A10%5D%3Bnode%281%29%3Bout%3B",
    "ok": true,
-   "code": null,
-   "ms": 99,
-   "msg": "indisponible à cet instant, un autre serveur Overpass répond : <urlopen error [Errno 101] Network is unreachable>",
-   "vital": false,
-   "essais": 2
+   "code": 200,
+   "ms": 820,
+   "msg": "HTTP 200",
+   "vital": false
   },
   "overpass4": {
    "lbl": "Overpass, miroir de secours (maps.mail.ru)",
    "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A10%5D%3Bnode%281%29%3Bout%3B",
    "ok": true,
    "code": 200,
-   "ms": 8407,
+   "ms": 6590,
    "msg": "HTTP 200",
-   "vital": false,
-   "essais": 2
+   "vital": false
   },
   "overpass5": {
    "lbl": "Overpass, miroir suisse (osm.ch)",
    "url": "https://overpass.osm.ch/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A10%5D%3Bnode%281%29%3Bout%3B",
    "ok": true,
    "code": 200,
-   "ms": 610,
+   "ms": 787,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -205,34 +201,37 @@
    "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM&TILEMATRIX=6&TILEROW=22&TILECOL=32&FORMAT=image%2Fjpeg",
    "ok": true,
    "code": 200,
-   "ms": 964,
+   "ms": 1059,
    "msg": "HTTP 200",
    "vital": false
   },
   "bdnbS3": {
    "lbl": "Exports BDNB (CSTB)",
-   "url": "https://open-data.s3.fr-par.scw.cloud/bdnb_millesime_2026-02-b/millesime_2026-02-b_dep90/open_data_millesime_2026-02-b_dep90_csv.zip",
+   "url": "https://open-data.s3.fr-par.scw.cloud/bdnb_millesime_2026-02-a/millesime_2026-02-a_dep90/open_data_millesime_2026-02-a_dep90_csv.zip",
    "ok": true,
    "code": 200,
-   "ms": 697,
+   "ms": 684,
    "msg": "HTTP 200",
    "vital": false
   },
   "spot": {
    "lbl": "Prix spot (energy-charts)",
-   "url": "https://api.energy-charts.info/price?bzn=FR&start=2026-12-31&end=2026-12-31",
-   "ok": true,
-   "code": 200,
-   "ms": 711,
-   "msg": "HTTP 200",
-   "vital": false
+   "url": "https://api.energy-charts.info/price?bzn=FR&start=2027-01-01&end=2027-01-01",
+   "ok": false,
+   "code": null,
+   "ms": 25288,
+   "msg": "délai dépassé (25 s)",
+   "vital": false,
+   "essais": 2,
+   "ko_depuis": "2027-01-02",
+   "ko_jours": 1
   },
   "dila": {
    "lbl": "Journal officiel (open data DILA)",
    "url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/",
    "ok": true,
    "code": 200,
-   "ms": 702,
+   "ms": 939,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -241,7 +240,7 @@
    "url": "https://geo.api.gouv.fr/departements/59/communes?fields=code&format=json",
    "ok": true,
    "code": 200,
-   "ms": 701,
+   "ms": 958,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -250,31 +249,31 @@
    "url": "https://www.georisques.gouv.fr/api/v1/installations_classees?departement=59&page_size=1&page=1",
    "ok": false,
    "code": 200,
-   "ms": 1103,
+   "ms": 2787,
    "msg": "Expecting value: line 1 column 1 (char 0)",
    "vital": false,
    "essais": 2,
    "ko_depuis": "2027-01-01",
-   "ko_jours": 1
+   "ko_jours": 2
   },
   "georisquesOvh": {
    "lbl": "Installations classées via le relais OVH (repli du relais GitHub)",
    "url": "http://zbpbasv.cluster121.hosting.ovh.net/suivimarche/georisques-icpe.php?departement=59&page=1&page_size=1",
    "ok": false,
    "code": 502,
-   "ms": 3295,
+   "ms": 4263,
    "msg": "HTTP 502 : {\"erreur\":\"Géorisques ne répond pas (HTTP 302).\"}",
    "vital": false,
    "essais": 2,
    "ko_depuis": "2027-01-01",
-   "ko_jours": 1
+   "ko_jours": 2
   },
   "datagouv": {
    "lbl": "data.gouv.fr (friches, IREP, FINESS, élus)",
    "url": "https://www.data.gouv.fr/api/1/datasets/?q=finess&page_size=1",
    "ok": true,
    "code": 200,
-   "ms": 398,
+   "ms": 862,
    "msg": "HTTP 200",
    "vital": false
   },
@@ -283,7 +282,7 @@
    "url": "https://opendata.agencebio.org/api/gouv/operateurs/?departement=59&nb=1",
    "ok": true,
    "code": 200,
-   "ms": 425,
+   "ms": 669,
    "msg": "HTTP 200",
    "vital": false
   }
